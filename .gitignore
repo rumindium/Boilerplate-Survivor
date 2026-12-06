@@ -1,4 +1,52 @@
+# Dependencies (rebuild with `npm install`; Phaser is re-vendored by postinstall)
 node_modules/
-.dev/
+.pnp.*
+.yarn/cache/
+.yarn/install-state.gz
+
+# macOS / Windows filesystem junk
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE folders
+.idea/
+.vscode/
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Local environment files and secrets — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+
+# Local logs
 *.log
+logs/
+
+# Save backups downloaded from SETTINGS → EXPORT SAVE
+boilerplate-survivor-*.json
+*.save
+save/
+
+# Local scratch, caches and build output
+.dev/
+.cache/
+dist/
+coverage/
+tmp/
+
+# Playwright / test artifacts, if you add tests later
+test-results/
+playwright-report/
