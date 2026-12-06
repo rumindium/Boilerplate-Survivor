@@ -1,0 +1,16 @@
+{
+  "name": "boilerplate-survivor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Boilerplate Survivor — an offline Phaser 3 top-down survival game skeleton, weapons left to you.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "vendor": "node scripts/vendor-phaser.mjs",
+    "postinstall": "node scripts/vendor-phaser.mjs"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  }
+}

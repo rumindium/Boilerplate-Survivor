@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Boilerplate Survivor — an offline Phaser 3 top-down survival game skeleton." />
+    <title>Boilerplate Survivor</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <div id="game" role="application" aria-label="Boilerplate Survivor main menu"></div>
+
+      <div class="crt" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <div id="boot" class="boot" aria-hidden="true">
+        <div class="boot__logo">B<span>S</span></div>
+        <div class="boot__bar"><span></span></div>
+        <p class="boot__hint">calibrating neon</p>
+      </div>
+
+      <noscript>
+        <p class="fallback">Boilerplate Survivor needs JavaScript enabled to run.</p>
+      </noscript>
+    </main>
+
+    <!-- Vendored build so the game loads offline, straight from the filesystem. -->
+    <script src="./vendor/phaser.min.js"></script>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
